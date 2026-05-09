@@ -1,0 +1,64 @@
+section.hero {
+    margin-top: 3rem;
+}
+section.hero .parent-avatar {
+    align-items: end;
+    gap: 0.6rem;
+}
+section.hero .left-section {
+    flex-grow:  1;
+}
+section.hero .avataer {
+    width: 88px;
+    border-radius: 50%;
+    border: 1px solid darkorange;
+    padding: 1px;
+    box-shadow: 2px 2px 40px rgba(203,200,200,0586) inset;
+    
+}
+section.hero .left-section .icon-verified {
+    color: var(--blue);
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+}
+
+section.hero h1.title {
+font-size: 3.58rem;
+line-height: 4.3rem;
+margin: 24px 0;
+color: var(--title);
+}
+section.hero p.sub-title {
+    
+color: var(--subtitle);
+font-size: 0.9rem;
+line-height: 1.65rem;
+margin: 32px 0;
+}
+section.hero .icons {
+    gap: 1.5rem;
+   
+}
+section.hero .icons .icon {
+
+    font-size: 1.3rem;
+    transition: 0.3s;
+   
+    font-size: 1.3rem;
+    color: var(--subtitle);
+}
+section.hero .icons .icon:hover {
+
+    font-size: 1.4rem;
+    cursor: pointer;
+    color: var(--icon-hover);
+}
+section.hero .animation {
+    width: 100%;
+    translate: 100px 55px;
+}
+@media (max-width:1200px) {
+    section.hero .animation {
+        display: none;
+    }
+}
